@@ -1,0 +1,1 @@
+`cd / && apk add --no-cache ncdu && ncdu -e`
