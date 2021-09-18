@@ -1,1 +1,1 @@
-`docker run --rm -it --user root -v ${PWD}:/build --workdir /build plugfox/flutter:base-stable bash`
+`docker run --rm -it --user root -v ${PWD}:/build --workdir /build plugfox/flutter:stable-base bash`
