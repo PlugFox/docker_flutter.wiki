@@ -103,6 +103,8 @@ services:
 
 + Build and serve
 
-`docker compose -f ./site.compose.yml up -d site`
+```bash
+docker compose -f ./site.compose.yml up -d site
+```
 
 + And after all you can open `localhost` in browser  
