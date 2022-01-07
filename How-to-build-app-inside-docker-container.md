@@ -1,4 +1,3 @@
-# How to build app inside docker container
 
 ```bash
 docker run --rm -it -v ${PWD}:/project --workdir /project --user=root:root --name flutter_stable_web \
