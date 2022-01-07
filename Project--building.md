@@ -5,6 +5,31 @@ docker run --rm -it -v ${PWD}:/project --workdir /project --user=root:root --nam
   plugfox/flutter:stable-web /bin/bash -c \
   "cd /project && flutter pub get && flutter pub run build_runner build && flutter build web --release"
 ```
+
+# How to build in github pipeline:
+
+```yml
+name: BUILD
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: plugfox/flutter:stable-android-warmed
+    steps:
+      - uses: actions/checkout@v2
+
+      - name: 🕊️ Get dependencies
+        run: flutter pub get
+
+      - name: ✨ Codegeneration
+        run: flutter pub run build_runner build --delete-conflicting-outputs --release
+
+      - name: 🏗️ Build apk
+        run: flutter build apk --release --pub --shrink --target-platform android-arm,android-arm64,android-x64
+```
   
 # How to build and serve with docker compose:
 
