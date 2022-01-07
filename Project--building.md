@@ -35,7 +35,7 @@ jobs:
 
 > ⚠️ **BEWARE IN MY EXAMPLE I USE MONOREPO WITH SUBFOLDERS `shared` AND `client`** ⚠️
 
-### Create `./dockerfiles/site.dockerfile`
++ Create `./dockerfiles/site.dockerfile`
 ```dockerfile
 # Prepare web release
 FROM plugfox/flutter:stable-web AS build
@@ -70,7 +70,7 @@ COPY --from=build --chown=101:101 /home/client/build/web /usr/share/nginx/html
 EXPOSE 80/tcp
 ```
 
-### Create `./site.compose.yml`
++ Create `./site.compose.yml`
 ```dockerfile
 version: '3.9'
 
@@ -101,11 +101,8 @@ services:
           memory: 256M
 ```
 
-### Build and serve
++ Build and serve
 
 `docker compose -f ./site.compose.yml up -d site`
 
-And after all you can open `localhost` in browser  
-  
-  
-_Docker stack the same idea_
++ And after all you can open `localhost` in browser  
