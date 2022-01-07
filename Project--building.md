@@ -1,4 +1,4 @@
-### How to simple build project inside docker container:
+# How to simple build project inside docker container:
 
 ```bash
 docker run --rm -it -v ${PWD}:/project --workdir /project --user=root:root --name flutter_stable_web \
@@ -6,7 +6,7 @@ docker run --rm -it -v ${PWD}:/project --workdir /project --user=root:root --nam
   "cd /project && flutter pub get && flutter pub run build_runner build && flutter build web --release"
 ```
   
-### How to build and serve with docker compose:
+# How to build and serve with docker compose:
 
 > ⚠️ **BEWARE IN MY EXAMPLE I USE MONOREPO WITH SUBFOLDERS `shared` AND `client`** ⚠️
 
