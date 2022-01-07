@@ -6,7 +6,7 @@ docker run --rm -it -v ${PWD}:/project --workdir /project --user=root:root --nam
   "cd /project && flutter pub get && flutter pub run build_runner build && flutter build web --release"
 ```
 
-# How to build in github CI pipeline:
+# How to build in GitHub CI pipeline:
 
 ```yml
 name: BUILD
